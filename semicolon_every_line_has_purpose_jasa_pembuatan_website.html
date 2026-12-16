@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEM;COLON — Every Line Has Purpose | Jasa Pembuatan Website</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Anton (Condensed Display), Plus Jakarta Sans (Clean Body), JetBrains Mono (Editorial Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            paper: {
+              base: '#E8E4DF',
+              light: '#EFECE6',
+              dark: '#DCD6CE',
+            },
+            royal: {
+              900: '#1E3A8A',
+              800: '#1D4ED8',
+              950: '#172554',
+            },
+            crimson: {
+              600: '#C81E32',
+              700: '#A31627',
+            },
+            ink: {
+              900: '#111827',
+              700: '#374151',
+            },
+            editorial: {
+              purple: '#7E22CE',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Authentic Recycled Paper Texture & Organic Flecks Overlay */
+    body {
+      background-color: #E8E4DF;
+      color: #111827;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .paper-canvas {
+      background-color: #E8E4DF;
+      background-image:
+        radial-gradient(rgba(17, 24, 39, 0.08) 1px, transparent 0),
+        radial-gradient(rgba(120, 113, 108, 0.12) 0.8px, transparent 0),
+        linear-gradient(125deg, rgba(255, 255, 255, 0.25) 0%, rgba(17, 24, 39, 0.03) 100%);
+      background-size: 28px 28px, 19px 19px, 100% 100%;
+      background-position: 0 0, 11px 13px, 0 0;
+    }
+
+    .paper-card-light {
+      background-color: #EFECE6;
+      background-image: radial-gradient(rgba(17, 24, 39, 0.05) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+
+    /* Subtle SVG Grain Filter Layer */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.28;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)' opacity='0.35'/%3E%3C/svg%3E");
+    }
+
+    /* Crisp Boxy Editorial Shadows */
+    .editorial-shadow {
+      box-shadow: 5px 5px 0px #111827;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-shadow:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0px #1E3A8A;
+    }
+
+    .editorial-shadow-royal {
+      box-shadow: 5px 5px 0px #1E3A8A;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-shadow-royal:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0px #C81E32;
+    }
+
+    /* Swipe for More >>>> Chevrons Animation */
+    @keyframes chevronPulse {
+      0%, 100% { opacity: 0.25; transform: translateX(0); }
+      50% { opacity: 1; transform: translateX(3px); }
+    }
+    .chev-1 { animation: chevronPulse 1.5s infinite 0.0s; }
+    .chev-2 { animation: chevronPulse 1.5s infinite 0.18s; }
+    .chev-3 { animation: chevronPulse 1.5s infinite 0.36s; }
+    .chev-4 { animation: chevronPulse 1.5s infinite 0.54s; }
+
+    /* Smooth Scroll Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Silver Laptop Realistic Drop Shadow on Paper */
+    .laptop-drop-shadow {
+      filter: drop-shadow(14px 18px 16px rgba(17, 24, 39, 0.22));
+    }
+  </style>
+</head>
+<body class="paper-canvas font-sans antialiased selection:bg-royal-900 selection:text-paper-light">
+
+  <!-- Tactile Recycled Paper Noise Overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- TOP MICRO-METADATA STRIP (Slide 1 - 4 Header) -->
+  <div class="border-b-2 border-ink-900 bg-paper-dark/80 backdrop-blur-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs font-mono tracking-tight text-ink-900">
+      <div class="flex items-center gap-3">
+        <span class="font-bold uppercase bg-royal-900 text-paper-light px-2 py-0.5">IT'S GOOD START // ITENAS</span>
+        <span class="hidden sm:inline text-ink-700">IFB-409 KELAS CC — INFORMATIKA</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden md:inline text-ink-700">Created By: <strong class="text-ink-900">Kelompok Wirus</strong></span>
+        <a href="#kontak" class="font-bold text-crimson-600 hover:underline">semicolonwirus@gmail.comn</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITORIAL HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-paper-base/95 backdrop-blur-md border-b-2 border-ink-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Left: Framework Partners Wing Icon + SEM;COLON Wordmark -->
+      <a href="#" class="flex items-center gap-3.5 group">
+        <!-- Custom SVG Wing/Ribbon Logo inspired by top-left slide icon -->
+        <!-- <svg class="w-9 h-9 text-ink-900 group-hover:text-royal-900 transition-colors shrink-0" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+          <path d="M6 12C14 12 20 8 26 4V11C20 15 14 18 6 18V12Z"/>
+          <path d="M6 21C14 21 20 17 26 13V20C20 24 14 27 6 27V21Z"/>
+          <path d="M6 30C12 30 16 28 20 25V31C16 34 12 35 6 35V30Z"/>
+        </svg> -->
+        <!-- <div class="leading-none">
+          <div class="text-[11px] font-bold tracking-tight text-ink-900">Framework</div>
+          <div class="text-[11px] font-bold tracking-tight text-ink-900">Partners</div>
+        </div> -->
+        <!-- <div class="h-7 w-[2px] bg-ink-900/30 mx-1 hidden sm:block"></div> -->
+
+        <span class="font-display text-2xl sm:text-3xl tracking-wide text-royal-900 hidden sm:inline">
+          SEM<span class="text-crimson-600">;</span>COLON
+        </span>
+      </a>
+
+      <!-- Center/Right Navigation Links -->
+      <nav class="hidden md:flex items-center">
+        <a href="#layanan" class="px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-ink-900 hover:bg-royal-900 hover:text-paper-light border border-transparent hover:border-ink-900 transition-colors">Layanan</a>
+        <a href="#tentang" class="px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-ink-900 hover:bg-royal-900 hover:text-paper-light border border-transparent hover:border-ink-900 transition-colors">Tentang</a>
+        <a href="#bmc" class="px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-ink-900 hover:bg-royal-900 hover:text-paper-light border border-transparent hover:border-ink-900 transition-colors">Business Model</a>
+        <a href="#tim" class="px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-ink-900 hover:bg-royal-900 hover:text-paper-light border border-transparent hover:border-ink-900 transition-colors">Tim Wirus</a>
+      </nav>
+
+      <!-- Right CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="#kontak" class="bg-royal-900 hover:bg-crimson-600 text-paper-light font-mono text-xs font-bold uppercase tracking-wider px-5 py-3 border-2 border-ink-900 shadow-[3px_3px_0px_#111827] transition-colors">
+          Mulai Proyek
+        </a>
+        <button id="mobileNavBtn" aria-label="Menu Navigasi" class="md:hidden p-2.5 border-2 border-ink-900 bg-paper-light text-ink-900">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="square" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNavDrawer" class="hidden md:hidden border-t-2 border-ink-900 bg-paper-light px-6 py-5 space-y-2">
+      <a href="#layanan" class="block py-2.5 px-4 border border-ink-900 bg-paper-base font-mono text-xs font-bold uppercase">01. Layanan Kami</a>
+      <a href="#tentang" class="block py-2.5 px-4 border border-ink-900 bg-paper-base font-mono text-xs font-bold uppercase">02. Tentang &amp; Value</a>
+      <a href="#bmc" class="block py-2.5 px-4 border border-ink-900 bg-paper-base font-mono text-xs font-bold uppercase">03. Business Model Canvas</a>
+      <a href="#tim" class="block py-2.5 px-4 border border-ink-900 bg-paper-base font-mono text-xs font-bold uppercase">04. Tim Kelompok Wirus</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: DIRECTLY INSPIRED BY THE REFERENCE SLIDE POSTER -->
+  <section id="layanan" class="border-b-2 border-ink-900 pt-10 pb-14 sm:pt-14 sm:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      
+      <!-- Top Poster Meta Row -->
+      <div class="flex items-center justify-between text-xs font-mono text-ink-700 mb-6">
+        <span>PORTFOLIO &amp; DIGITAL SERVICE</span>
+        <span class="font-semibold text-ink-900">semicolonwirus@gmail.comn // @reallygreatsite</span>
+      </div>
+
+      <!-- Giant Royal Blue Condensed Headline -->
+      <div class="text-center mb-8 sm:mb-10">
+        <h1 class="font-display text-5xl sm:text-7xl lg:text-[88px] uppercase tracking-tight text-royal-900 leading-none select-none">
+          OUR BUSINESS
+        </h1>
+      </div>
+
+      <!-- SIGNATURE PURPLE-FRAMED LOCKUP: SEM;COLON | EVERY LINE HAS PURPOSE -->
+      <div class="border-2 border-editorial-purple bg-paper-light/60 p-5 sm:p-8 lg:px-10 lg:py-7 mb-12 sm:mb-16 editorial-shadow-royal">
+        <div class="flex flex-col lg:flex-row items-center justify-center gap-5 lg:gap-8">
+          <!-- Brand Wordmark -->
+          <div class="font-display text-5xl sm:text-6xl lg:text-[74px] tracking-wide leading-none text-royal-900 flex items-center">
+            <span>SEM</span><span class="text-crimson-600 mx-0.5">;</span><span>COLON</span>
+          </div>
+
+          <!-- Solid Royal Blue Vertical Separator -->
+          <div class="hidden lg:block w-2.5 h-20 bg-royal-900 shrink-0"></div>
+          <div class="block lg:hidden h-1.5 w-32 bg-royal-900"></div>
+
+          <!-- Stacked Crimson Red Tagline -->
+          <div class="font-display text-3xl sm:text-4xl lg:text-[42px] uppercase leading-[1.02] tracking-wide text-crimson-600 text-center lg:text-left">
+            EVERY LINE HAS<br/>PURPOSE
+          </div>
+        </div>
+      </div>
+
+      <!-- TWO-COLUMN BOXY SPLIT: NUMBERED LAYANAN LIST + INTERACTIVE SILVER LAPTOP MOCKUP -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Interactive Numbered Service List (Matching the Slide's Typography & Structure) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3">
+            <h2 class="font-sans font-bold text-2xl sm:text-3xl text-ink-900 tracking-tight">
+              Layanan:
+            </h2>
+            <span class="font-mono text-[11px] uppercase text-royal-900 font-bold bg-paper-light px-2.5 py-1 border border-ink-900">
+              Klik / Hover untuk Preview
+            </span>
+          </div>
+
+          <ol id="serviceList" class="space-y-2.5">
+            <li>
+              <button type="button" data-service="0" class="service-item active w-full text-left px-4 py-3.5 border-2 border-ink-900 bg-royal-900 text-paper-light font-sans font-semibold text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>1. Website Development</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-paper-light/90">Active &rarr;</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-service="1" class="service-item w-full text-left px-4 py-3.5 border-2 border-ink-900/25 hover:border-ink-900 bg-paper-light/70 hover:bg-paper-light text-ink-900 font-sans font-medium text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>2. UI/UX Design</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-ink-700">Preview</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-service="2" class="service-item w-full text-left px-4 py-3.5 border-2 border-ink-900/25 hover:border-ink-900 bg-paper-light/70 hover:bg-paper-light text-ink-900 font-sans font-medium text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>3. Website Maintenance</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-ink-700">Preview</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-service="3" class="service-item w-full text-left px-4 py-3.5 border-2 border-ink-900/25 hover:border-ink-900 bg-paper-light/70 hover:bg-paper-light text-ink-900 font-sans font-medium text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>4. Website Redesign</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-ink-700">Preview</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-service="4" class="service-item w-full text-left px-4 py-3.5 border-2 border-ink-900/25 hover:border-ink-900 bg-paper-light/70 hover:bg-paper-light text-ink-900 font-sans font-medium text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>5. Domain &amp; Hosting</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-ink-700">Preview</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-service="5" class="service-item w-full text-left px-4 py-3.5 border-2 border-ink-900/25 hover:border-ink-900 bg-paper-light/70 hover:bg-paper-light text-ink-900 font-sans font-medium text-base sm:text-lg flex items-center justify-between transition-all cursor-pointer">
+                <span>6. SEO Optimization</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-ink-700">Preview</span>
+              </button>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Right Column: Realistic Silver MacBook Mockup on Paper Surface -->
+        <div class="lg:col-span-7 flex flex-col items-center">
+          <div class="w-full max-w-xl laptop-drop-shadow">
+            <!-- Silver Aluminum Bezel Frame -->
+            <div class="bg-gradient-to-b from-[#E5E7EB] to-[#D1D5DB] border-2 border-[#6B7280] p-3 sm:p-4">
+              <!-- Camera Dot -->
+              <div class="flex justify-center mb-2">
+                <span class="w-2 h-2 bg-ink-900 inline-block"></span>
+              </div>
+
+              <!-- Dark Display Screen -->
+              <div class="bg-[#18181B] text-paper-light border-2 border-ink-900 p-5 sm:p-7 min-h-[295px] flex flex-col justify-between">
+                <!-- Screen Header Bar -->
+                <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 bg-crimson-600 inline-block"></span>
+                    <span class="w-2.5 h-2.5 bg-royal-800 inline-block"></span>
+                    <span class="w-2.5 h-2.5 bg-paper-base inline-block"></span>
+                    <span id="laptopTabTitle" class="font-mono text-[11px] text-paper-base/80 ml-2">01_website_development.html</span>
+                  </div>
+                  <!-- Toggle Preview UI vs Clean Code -->
+                  <button type="button" id="laptopModeToggle" class="font-mono text-[11px] uppercase px-2.5 py-1 border border-white/40 hover:bg-royal-900 text-paper-light transition-colors cursor-pointer">
+                    Lihat Kode &lt;/&gt;
+                  </button>
+                </div>
+
+                <!-- Mode A: Service Preview UI -->
+                <div id="laptopUiContent" class="space-y-4 my-auto">
+                  <div class="inline-block bg-crimson-600 text-white font-mono text-[11px] font-bold uppercase px-2.5 py-0.5">
+                    LAYANAN #<span id="previewNumber">01</span>
+                  </div>
+                  <h3 id="previewTitle" class="font-display text-3xl sm:text-4xl uppercase tracking-wide text-white">
+                    Website Development
+                  </h3>
+                  <p id="previewDesc" class="text-sm sm:text-base text-paper-base/85 leading-relaxed">
+                    Pembuatan website profesional dan responsif dari nol yang disesuaikan penuh dengan identitas UMKM, perusahaan, maupun portofolio personal Anda.
+                  </p>
+                  <div class="pt-2 flex flex-wrap items-center gap-2" id="previewTags">
+                    <span class="font-mono text-[11px] border border-white/25 px-2.5 py-1 text-paper-base/90">Custom Build</span>
+                    <span class="font-mono text-[11px] border border-white/25 px-2.5 py-1 text-paper-base/90">Mobile Responsive</span>
+                    <span class="font-mono text-[11px] border border-white/25 px-2.5 py-1 text-paper-base/90">Fast Performance</span>
+                  </div>
+                </div>
+
+                <!-- Mode B: Clean Code Snippet -->
+                <div id="laptopCodeContent" class="hidden font-mono text-xs sm:text-sm space-y-1.5 text-paper-base/90 my-auto">
+                  <div class="text-paper-base/50">// SEM;COLON — Every Line Has Purpose</div>
+                  <div><span class="text-crimson-600 font-bold">export const</span> serviceConfig = {</div>
+                  <div class="pl-4">service: <span id="codeServiceName" class="text-amber-300">"Website Development"</span>,</div>
+                  <div class="pl-4">clientFocus: [<span class="text-emerald-300">"UMKM"</span>, <span class="text-emerald-300">"Perusahaan"</span>, <span class="text-emerald-300">"Individu"</span>],</div>
+                  <div class="pl-4">responsive: <span class="text-sky-300">true</span>,</div>
+                  <div class="pl-4">purposeDriven: <span class="text-sky-300">true</span></div>
+                  <div>};</div>
+                </div>
+
+                <!-- Screen Bottom Status -->
+                <div class="pt-4 mt-4 border-t border-white/15 flex items-center justify-between font-mono text-[11px] text-paper-base/60">
+                  <span>SEM;COLON STUDIO</span>
+                  <button type="button" onclick="selectServiceForInquiry()" class="text-paper-light underline hover:text-crimson-600 cursor-pointer">
+                    Konsultasi Layanan Ini &rarr;
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Silver Aluminum Keyboard Base Lip -->
+            <div class="h-4 bg-gradient-to-b from-[#F3F4F6] via-[#D1D5DB] to-[#9CA3AF] border-x-2 border-b-2 border-[#4B5563] mx-[-14px] sm:mx-[-22px] flex justify-center">
+              <div class="w-24 h-1.5 bg-[#9CA3AF] border-x border-b border-[#6B7280]"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Hero Tagline & Slide Footer Row (Matching Image Layout) -->
+      <div class="mt-14 sm:mt-16 pt-8 border-t-2 border-ink-900">
+        <p class="text-center font-sans font-bold italic text-2xl sm:text-3xl text-ink-900 mb-8">
+          Turn Your Ideas Into Digital Reality.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-4 font-mono text-xs sm:text-sm text-ink-900">
+          <span class="font-medium">www.reallygreatsite.com // semicolonwirus@gmail.comn</span>
+          <a href="#tentang" class="inline-flex items-center gap-1.5 font-bold hover:text-royal-900 transition-colors">
+            <span>Swipe for More</span>
+            <span class="inline-flex font-extrabold tracking-tighter">
+              <span class="chev-1">&gt;</span>
+              <span class="chev-2">&gt;</span>
+              <span class="chev-3">&gt;</span>
+              <span class="chev-4">&gt;</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: ABOUT & VALUE PROPOSITION (Slides 3 & 5) -->
+  <section id="tentang" class="reveal-section border-b-2 border-ink-900 py-16 sm:py-24 bg-paper-light/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b-2 border-ink-900">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-crimson-600 block mb-2">
+            01 // MANIFESTO &amp; VALUE PROPOSITION
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase text-royal-900 leading-none">
+            EVERY LINE HAS A PURPOSE
+          </h2>
+        </div>
+        <span class="font-mono text-xs border-2 border-ink-900 bg-paper-base px-3 py-1.5 font-bold">
+          SOLUSI DIGITAL TERPADU
+        </span>
+      </div>
+
+      <!-- Core Mission Box (Slide 3) -->
+      <div class="mt-10 border-2 border-ink-900 bg-paper-base p-8 sm:p-10 editorial-shadow">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-4 border-b-2 lg:border-b-0 lg:border-r-2 border-ink-900 pb-6 lg:pb-0 lg:pr-8">
+            <div class="font-display text-4xl sm:text-5xl text-royal-900">
+              SEM<span class="text-crimson-600">;</span>COLON
+            </div>
+            <p class="font-mono text-xs uppercase tracking-wider text-ink-700 mt-2">
+              Web Development &amp; Digital Identity Studio
+            </p>
+          </div>
+          <div class="lg:col-span-8">
+            <p class="text-base sm:text-lg text-ink-900 leading-relaxed font-medium">
+              Kami hadir sebagai solusi digital yang membantu <strong class="text-royal-900">UMKM, perusahaan, dan individu</strong> mengembangkan bisnis serta identitas mereka melalui layanan pembuatan website yang profesional, modern, dan responsif.
+            </p>
+            <p class="text-base sm:text-lg text-ink-700 leading-relaxed mt-4">
+              Dengan mengutamakan desain yang menarik, fungsionalitas, dan kebutuhan pelanggan, kami mengubah ide menjadi solusi digital yang memiliki nilai dan tujuan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Value Proposition Two-Column Split: USP vs ESP (Slide 5) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-10">
+        
+        <!-- Unique Selling Proposition -->
+        <div class="border-2 border-ink-900 bg-paper-light p-8 sm:p-10 editorial-shadow-royal">
+          <div class="flex items-center justify-between pb-5 mb-6 border-b-2 border-ink-900">
+            <div>
+              <span class="font-mono text-xs font-bold uppercase text-royal-900">KEUNGGULAN TEKNIS</span>
+              <h3 class="font-display text-2xl sm:text-3xl uppercase text-ink-900 mt-1">Unique Selling Proposition</h3>
+            </div>
+            <span class="bg-royal-900 text-paper-light font-mono text-xs font-bold px-3 py-1.5 border border-ink-900">USP</span>
+          </div>
+
+          <ul class="space-y-4 text-sm sm:text-base text-ink-900">
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-ink-900 text-paper-light px-2 py-1 mt-0.5 shrink-0">01</span>
+              <span>Menyediakan layanan pembuatan website yang dapat <strong>disesuaikan dengan kebutuhan pelanggan</strong>.</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-ink-900 text-paper-light px-2 py-1 mt-0.5 shrink-0">02</span>
+              <span>Menghadirkan desain website <strong>modern, responsif, dan mudah digunakan</strong>.</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-ink-900 text-paper-light px-2 py-1 mt-0.5 shrink-0">03</span>
+              <span>Menawarkan berbagai layanan digital dalam satu tempat (<strong>one-stop digital solution</strong>).</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Emotional Selling Proposition -->
+        <div class="border-2 border-ink-900 bg-paper-light p-8 sm:p-10 editorial-shadow">
+          <div class="flex items-center justify-between pb-5 mb-6 border-b-2 border-ink-900">
+            <div>
+              <span class="font-mono text-xs font-bold uppercase text-crimson-600">DAMPAK &amp; KEPERCAYAAN</span>
+              <h3 class="font-display text-2xl sm:text-3xl uppercase text-ink-900 mt-1">Emotional Selling Proposition</h3>
+            </div>
+            <span class="bg-crimson-600 text-paper-light font-mono text-xs font-bold px-3 py-1.5 border border-ink-900">ESP</span>
+          </div>
+
+          <ul class="space-y-4 text-sm sm:text-base text-ink-900">
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-crimson-600 text-paper-light px-2 py-1 mt-0.5 shrink-0">01</span>
+              <span>Membantu pelanggan membangun <strong>identitas bisnis yang lebih profesional</strong>.</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-crimson-600 text-paper-light px-2 py-1 mt-0.5 shrink-0">02</span>
+              <span>Memberikan kemudahan bagi pelaku usaha untuk <strong>mengembangkan bisnis secara digital</strong>.</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <span class="font-mono text-xs font-bold bg-crimson-600 text-paper-light px-2 py-1 mt-0.5 shrink-0">03</span>
+              <span>Meningkatkan <strong>kepercayaan pelanggan</strong> melalui kehadiran website yang profesional.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: INTERACTIVE BUSINESS MODEL CANVAS (BMC) EXPLORER (Slides 4, 6, 7, 8, 9, 10) -->
+  <section id="bmc" class="reveal-section border-b-2 border-ink-900 py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b-2 border-ink-900">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-royal-900 block mb-2">
+            02 // BUSINESS MODEL ARCHITECTURE
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase text-ink-900 leading-none">
+            BUSINESS MODEL <span class="text-royal-900">CANVAS</span>
+          </h2>
+        </div>
+        <p class="font-mono text-xs text-ink-700 max-w-sm">
+          Pilih kategori di bawah untuk meninjau arsitektur lengkap operasional dan strategi bisnis SEM;COLON.
+        </p>
+      </div>
+
+      <!-- Filterable Tab Buttons -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8" role="tablist">
+        <button type="button" onclick="filterBmc('all')" id="bmc-btn-all" class="bmc-filter-btn px-4 py-3.5 border-2 border-ink-900 bg-royal-900 text-paper-light font-mono text-xs font-bold uppercase tracking-wider text-left cursor-pointer transition-colors">
+          [00] Semua Blok BMC
+        </button>
+        <button type="button" onclick="filterBmc('market')" id="bmc-btn-market" class="bmc-filter-btn px-4 py-3.5 border-2 border-ink-900 bg-paper-light text-ink-900 hover:bg-paper-dark font-mono text-xs font-bold uppercase tracking-wider text-left cursor-pointer transition-colors">
+          [01] Segmen &amp; Relasi
+        </button>
+        <button type="button" onclick="filterBmc('ops')" id="bmc-btn-ops" class="bmc-filter-btn px-4 py-3.5 border-2 border-ink-900 bg-paper-light text-ink-900 hover:bg-paper-dark font-mono text-xs font-bold uppercase tracking-wider text-left cursor-pointer transition-colors">
+          [02] Aktivitas &amp; Mitra
+        </button>
+        <button type="button" onclick="filterBmc('finance')" id="bmc-btn-finance" class="bmc-filter-btn px-4 py-3.5 border-2 border-ink-900 bg-paper-light text-ink-900 hover:bg-paper-dark font-mono text-xs font-bold uppercase tracking-wider text-left cursor-pointer transition-colors">
+          [03] Revenue &amp; Cost
+        </button>
+      </div>
+
+      <!-- Structured Boxy BMC Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+        
+        <!-- BMC Block 1: Customer Segments -->
+        <div data-bmc-cat="market" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Customer Segments</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 04</span>
+          </div>
+          <div class="space-y-4 text-sm text-ink-900">
+            <div>
+              <div class="font-mono text-xs font-bold uppercase text-ink-700 mb-1">Demografis:</div>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>UMKM &amp; pemilik usaha kecil–menengah</li>
+                <li>Perusahaan dan organisasi</li>
+                <li>Individu dan profesional</li>
+                <li>Sekolah dan instansi pendidikan</li>
+              </ul>
+            </div>
+            <div>
+              <div class="font-mono text-xs font-bold uppercase text-ink-700 mb-1">Geografis:</div>
+              <p>Wilayah <strong>Bandung &amp; sekitarnya</strong> serta seluruh Indonesia melalui layanan online.</p>
+            </div>
+            <div>
+              <div class="font-mono text-xs font-bold uppercase text-ink-700 mb-1">Psikografis:</div>
+              <p>Pelaku usaha yang ingin go-digital, individu yang butuh portofolio online, serta mengutamakan efisiensi &amp; tampilan profesional.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMC Block 2: Customer Relationships -->
+        <div data-bmc-cat="market" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Customer Relationships</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 06</span>
+          </div>
+          <div class="space-y-4 text-sm text-ink-900">
+            <div class="p-3.5 border border-ink-900 bg-paper-base">
+              <div class="font-bold text-royal-900">1. Co-Creation</div>
+              <p class="text-xs sm:text-sm text-ink-700 mt-1">Melibatkan pelanggan dalam proses perencanaan dan pengembangan website agar hasil sesuai kebutuhan.</p>
+            </div>
+            <div class="p-3.5 border border-ink-900 bg-paper-base">
+              <div class="font-bold text-royal-900">2. Customer Support</div>
+              <p class="text-xs sm:text-sm text-ink-700 mt-1">Memberikan layanan konsultasi, bantuan teknis, dan komunikasi selama proses pengerjaan.</p>
+            </div>
+            <div class="p-3.5 border border-ink-900 bg-paper-base">
+              <div class="font-bold text-royal-900">3. Loyalty &amp; Maintenance</div>
+              <p class="text-xs sm:text-sm text-ink-700 mt-1">Menjaga hubungan jangka panjang melalui maintenance, garansi perbaikan, dan penawaran layanan lanjutan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMC Block 3: Channels -->
+        <div data-bmc-cat="market" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Channels</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 07</span>
+          </div>
+          <ol class="space-y-3 text-sm text-ink-900">
+            <li class="border-b border-ink-900/20 pb-2.5">
+              <strong class="text-ink-900">1. Website Resmi:</strong> Menampilkan informasi layanan, portofolio, dan kontak Semicolon.
+            </li>
+            <li class="border-b border-ink-900/20 pb-2.5">
+              <strong class="text-ink-900">2. Media Sosial:</strong> Instagram (<span class="text-crimson-600 font-mono text-xs">semicolonwirus@gmail.comn</span>) &amp; TikTok untuk promosi dan showcase proyek.
+            </li>
+            <li class="border-b border-ink-900/20 pb-2.5">
+              <strong class="text-ink-900">3. WhatsApp Business:</strong> Sarana konsultasi dan komunikasi langsung dengan pelanggan.
+            </li>
+            <li class="border-b border-ink-900/20 pb-2.5">
+              <strong class="text-ink-900">4. Marketplace Jasa:</strong> Memasarkan layanan melalui platform penyedia jasa freelance.
+            </li>
+            <li>
+              <strong class="text-ink-900">5. Word of Mouth:</strong> Rekomendasi dari pelanggan sebelumnya.
+            </li>
+          </ol>
+        </div>
+
+        <!-- BMC Block 4: Key Activities -->
+        <div data-bmc-cat="ops" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Key Activities</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 09</span>
+          </div>
+          <ol class="space-y-3 text-sm text-ink-900">
+            <li class="flex items-center gap-3 p-2.5 border border-ink-900/30 bg-paper-base">
+              <span class="font-mono font-bold text-royal-900">01</span>
+              <span>Konsultasi kebutuhan pelanggan</span>
+            </li>
+            <li class="flex items-center gap-3 p-2.5 border border-ink-900/30 bg-paper-base">
+              <span class="font-mono font-bold text-royal-900">02</span>
+              <span>Mendesain tampilan website (UI/UX)</span>
+            </li>
+            <li class="flex items-center gap-3 p-2.5 border border-ink-900/30 bg-paper-base">
+              <span class="font-mono font-bold text-royal-900">03</span>
+              <span>Mengembangkan website (Development)</span>
+            </li>
+            <li class="flex items-center gap-3 p-2.5 border border-ink-900/30 bg-paper-base">
+              <span class="font-mono font-bold text-royal-900">04</span>
+              <span>Melakukan testing dan debugging</span>
+            </li>
+            <li class="flex items-center gap-3 p-2.5 border border-ink-900/30 bg-paper-base">
+              <span class="font-mono font-bold text-royal-900">05</span>
+              <span>Melakukan maintenance website</span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- BMC Block 5: Key Resources & Key Partners -->
+        <div data-bmc-cat="ops" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Resources &amp; Partners</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 09</span>
+          </div>
+          <div class="space-y-4 text-sm text-ink-900">
+            <div>
+              <div class="font-mono text-xs font-bold uppercase text-royal-900 mb-1.5">Key Resources:</div>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Web Developer &amp; UI/UX Designer</li>
+                <li>Komputer / laptop &amp; software pengembangan</li>
+                <li>Server dan hosting</li>
+              </ul>
+            </div>
+            <div class="pt-3 border-t border-ink-900/20">
+              <div class="font-mono text-xs font-bold uppercase text-crimson-600 mb-1.5">Key Partners:</div>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Penyedia layanan hosting &amp; domain</li>
+                <li>Penyedia cloud server</li>
+                <li>Penyedia template &amp; plugin</li>
+                <li>Mitra freelancer</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMC Block 6: Revenue Streams & Cost Structure -->
+        <div data-bmc-cat="finance" class="bmc-card border-2 border-ink-900 bg-paper-light p-7 sm:p-8 editorial-shadow">
+          <div class="flex items-center justify-between border-b-2 border-ink-900 pb-3 mb-5">
+            <h3 class="font-display text-2xl uppercase text-royal-900">Revenue &amp; Cost</h3>
+            <span class="font-mono text-xs font-bold text-crimson-600">SLIDE 08 &amp; 10</span>
+          </div>
+          <div class="space-y-4 text-sm text-ink-900">
+            <div>
+              <div class="font-mono text-xs font-bold uppercase text-royal-900 mb-1.5">Revenue Streams:</div>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Pembuatan website custom &amp; jasa maintenance</li>
+                <li>Penjualan &amp; pengelolaan domain/hosting</li>
+                <li>Redesign, penambahan fitur, &amp; optimasi SEO</li>
+              </ul>
+            </div>
+            <div class="pt-3 border-t border-ink-900/20">
+              <div class="font-mono text-xs font-bold uppercase text-crimson-600 mb-1">Cost Structure:</div>
+              <p class="mb-1"><strong>Fixed:</strong> Operasional perusahaan, langganan software, perangkat kerja.</p>
+              <p><strong>Variable:</strong> Domain &amp; hosting klien, template/plugin, tenaga freelancer proyek, promosi.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: TIM KELOMPOK WIRUS (Slide 2) -->
+  <section id="tim" class="reveal-section border-b-2 border-ink-900 py-16 sm:py-24 bg-paper-light/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b-2 border-ink-900">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-crimson-600 block mb-2">
+            03 // CREATED BY KELOMPOK WIRUS
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase text-royal-900 leading-none">
+            ANGGOTA KELOMPOK
+          </h2>
+        </div>
+        <div class="font-mono text-xs font-bold uppercase bg-ink-900 text-paper-light px-4 py-2">
+          IFB-409 KELAS CC • INFORMATIKA ITENAS
+        </div>
+      </div>
+
+      <!-- 4 Team Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+        
+        <div class="border-2 border-ink-900 bg-paper-base p-7 editorial-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 bg-royal-900 text-paper-light border-2 border-ink-900 flex items-center justify-center font-display text-xl">01</span>
+              <span class="font-mono text-xs font-bold border border-ink-900 bg-paper-light px-2.5 py-1">152024127</span>
+            </div>
+            <h3 class="font-sans font-bold text-xl text-ink-900 leading-snug">Dzakiyya Puteri Aulia</h3>
+            <p class="font-mono text-xs text-royal-900 uppercase mt-2">Kelompok Wirus // SEM;COLON</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-ink-900/20 font-mono text-[11px] text-ink-700 flex justify-between">
+            <span>INFORMATIKA</span>
+            <span>ITENAS</span>
+          </div>
+        </div>
+
+        <div class="border-2 border-ink-900 bg-paper-base p-7 editorial-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 bg-crimson-600 text-paper-light border-2 border-ink-900 flex items-center justify-center font-display text-xl">02</span>
+              <span class="font-mono text-xs font-bold border border-ink-900 bg-paper-light px-2.5 py-1">152024130</span>
+            </div>
+            <h3 class="font-sans font-bold text-xl text-ink-900 leading-snug">Nuraeni Solihah</h3>
+            <p class="font-mono text-xs text-royal-900 uppercase mt-2">Kelompok Wirus // SEM;COLON</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-ink-900/20 font-mono text-[11px] text-ink-700 flex justify-between">
+            <span>INFORMATIKA</span>
+            <span>ITENAS</span>
+          </div>
+        </div>
+
+        <div class="border-2 border-ink-900 bg-paper-base p-7 editorial-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 bg-royal-900 text-paper-light border-2 border-ink-900 flex items-center justify-center font-display text-xl">03</span>
+              <span class="font-mono text-xs font-bold border border-ink-900 bg-paper-light px-2.5 py-1">152024142</span>
+            </div>
+            <h3 class="font-sans font-bold text-xl text-ink-900 leading-snug">Syahrina Alma F</h3>
+            <p class="font-mono text-xs text-royal-900 uppercase mt-2">Kelompok Wirus // SEM;COLON</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-ink-900/20 font-mono text-[11px] text-ink-700 flex justify-between">
+            <span>INFORMATIKA</span>
+            <span>ITENAS</span>
+          </div>
+        </div>
+
+        <div class="border-2 border-ink-900 bg-paper-base p-7 editorial-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 bg-crimson-600 text-paper-light border-2 border-ink-900 flex items-center justify-center font-display text-xl">04</span>
+              <span class="font-mono text-xs font-bold border border-ink-900 bg-paper-light px-2.5 py-1">152024152</span>
+            </div>
+            <h3 class="font-sans font-bold text-xl text-ink-900 leading-snug">Deden Roga N</h3>
+            <p class="font-mono text-xs text-royal-900 uppercase mt-2">Kelompok Wirus // SEM;COLON</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-ink-900/20 font-mono text-[11px] text-ink-700 flex justify-between">
+            <span>INFORMATIKA</span>
+            <span>ITENAS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: INTERACTIVE PROJECT INQUIRY & BRIEF GENERATOR -->
+  <section id="kontak" class="reveal-section border-b-2 border-ink-900 py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="border-2 border-ink-900 bg-paper-light p-8 sm:p-12 editorial-shadow-royal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          
+          <!-- Left Info -->
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+            <div>
+              <span class="font-mono text-xs font-bold uppercase tracking-widest text-crimson-600 block mb-2">
+                04 // KONSULTASI &amp; PEMESANAN
+              </span>
+              <h2 class="font-display text-4xl sm:text-5xl uppercase text-royal-900 leading-none">
+                TURN YOUR IDEAS INTO DIGITAL REALITY.
+              </h2>
+              <p class="text-sm sm:text-base text-ink-700 mt-4 leading-relaxed">
+                Lengkapi detail kebutuhan website Anda di samping untuk membuat pesan konsultasi terstruktur yang siap dikirimkan ke tim <strong>SEM;COLON</strong> melalui WhatsApp Business atau DM Instagram.
+              </p>
+            </div>
+
+            <div class="border-t-2 border-ink-900 pt-5 space-y-2 font-mono text-xs text-ink-900">
+              <div>Instagram: <strong class="text-crimson-600">semicolonwirus@gmail.comn</strong></div>
+              <!-- <div>TikTok: <strong class="text-royal-900">semicolonwirus@gmail.comn</strong></div> -->
+              <div>Basis Operasional: Bandung &amp; Online se-Indonesia</div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="lg:col-span-7">
+            <form id="inquiryForm" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-mono text-xs font-bold uppercase text-ink-900 mb-1.5">Nama / Instansi / UMKM</label>
+                  <input type="text" id="inputName" required placeholder="Contoh: Kedai Kopi Bandung" class="w-full bg-paper-base border-2 border-ink-900 focus:border-royal-900 outline-none px-4 py-3 text-sm text-ink-900" />
+                </div>
+                <div>
+                  <label class="block font-mono text-xs font-bold uppercase text-ink-900 mb-1.5">Pilih Layanan</label>
+                  <select id="inputService" class="w-full bg-paper-base border-2 border-ink-900 focus:border-royal-900 outline-none px-4 py-3 text-sm text-ink-900">
+                    <option value="1. Website Development">1. Website Development</option>
+                    <option value="2. UI/UX Design">2. UI/UX Design</option>
+                    <option value="3. Website Maintenance">3. Website Maintenance</option>
+                    <option value="4. Website Redesign">4. Website Redesign</option>
+                    <option value="5. Domain & Hosting">5. Domain &amp; Hosting</option>
+                    <option value="6. SEO Optimization">6. SEO Optimization</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block font-mono text-xs font-bold uppercase text-ink-900 mb-1.5">Deskripsi Kebutuhan Proyek</label>
+                <textarea id="inputNotes" rows="3" placeholder="Jelaskan jenis website, fitur yang diinginkan, atau target peluncuran..." class="w-full bg-paper-base border-2 border-ink-900 focus:border-royal-900 outline-none px-4 py-3 text-sm text-ink-900"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <button type="submit" class="bg-royal-900 hover:bg-crimson-600 text-paper-light font-mono text-xs font-bold uppercase tracking-wider px-6 py-4 border-2 border-ink-900 shadow-[4px_4px_0px_#111827] transition-colors cursor-pointer">
+                  Buat &amp; Salin Brief Konsultasi
+                </button>
+                <span id="copyStatusMsg" class="hidden font-mono text-xs font-bold text-royal-900">
+                  &#10003; Brief berhasil disalin ke clipboard!
+                </span>
+              </div>
+
+              <!-- Generated Brief Preview -->
+              <div id="briefResultContainer" class="hidden mt-4 border-2 border-ink-900 bg-paper-base p-4 font-mono text-xs text-ink-900">
+                <div class="font-bold text-crimson-600 mb-1">// FORMAT PESAN SIAP KIRIM:</div>
+                <pre id="briefResultText" class="whitespace-pre-wrap font-mono text-xs leading-relaxed"></pre>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="bg-paper-dark py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-ink-900">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-2xl text-royal-900">SEM<span class="text-crimson-600">;</span>COLON</span>
+        <span>— Every Line Has Purpose</span>
+      </div>
+      <div class="text-ink-700 text-center">
+        Created by Kelompok Wirus • IFB-409 Kelas CC • Informatika ITENAS
+      </div>
+      <a href="#" class="font-bold hover:text-crimson-600 transition-colors">
+        Swipe to Top ^^^^
+      </a>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT FOR INTERACTIVITY & SMOOTH ANIMATIONS -->
+  <script>
+    // 1. Mobile Navigation Toggle
+    const mobileNavBtn = document.getElementById('mobileNavBtn');
+    const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+    mobileNavBtn.addEventListener('click', () => {
+      mobileNavDrawer.classList.toggle('hidden');
+    });
+    mobileNavDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileNavDrawer.classList.add('hidden'));
+    });
+
+    // 2. Service Data for Interactive Laptop Screen
+    const servicesData = [
+      {
+        num: '01',
+        file: '01_website_development.html',
+        title: 'Website Development',
+        desc: 'Pembuatan website profesional dan responsif dari nol yang disesuaikan penuh dengan identitas UMKM, perusahaan, maupun portofolio personal Anda.',
+        tags: ['Custom Build', 'Mobile Responsive', 'Clean Architecture']
+      },
+      {
+        num: '02',
+        file: '02_ui_ux_design.fig',
+        title: 'UI/UX Design',
+        desc: 'Perancangan antarmuka modern yang estetis dan mudah digunakan (user-friendly) untuk meningkatkan kenyamanan dan kepercayaan pengunjung.',
+        tags: ['Wireframing', 'Modern Visual', 'User-Centered']
+      },
+      {
+        num: '03',
+        file: '03_website_maintenance.sh',
+        title: 'Website Maintenance',
+        desc: 'Pemeliharaan berkala, pembaruan konten, backup rutin, serta monitoring keamanan agar performa website Anda selalu prima setiap saat.',
+        tags: ['24/7 Monitoring', 'Bug Guarantee', 'Routine Backup']
+      },
+      {
+        num: '04',
+        file: '04_website_redesign.css',
+        title: 'Website Redesign',
+        desc: 'Pembaruan tampilan dan struktur website lama agar lebih modern, cepat, responsif di semua perangkat, dan relevan dengan identitas brand terbaru.',
+        tags: ['Visual Refresh', 'Mobile Optimization', 'UX Upgrade']
+      },
+      {
+        num: '05',
+        file: '05_domain_hosting.conf',
+        title: 'Domain & Hosting',
+        desc: 'Penyediaan, pendaftaran, dan pengelolaan nama domain resmi (.com, .id) beserta infrastruktur cloud server berkecepatan tinggi.',
+        tags: ['Domain Management', 'Cloud Server', 'SSL Security']
+      },
+      {
+        num: '06',
+        file: '06_seo_optimization.json',
+        title: 'SEO Optimization',
+        desc: 'Optimasi struktur teknis dan kata kunci strategis agar website bisnis Anda mudah ditemukan oleh calon pelanggan di mesin pencari Google.',
+        tags: ['On-Page SEO', 'Speed Optimization', 'Search Visibility']
+      }
+    ];
+
+    let currentServiceIndex = 0;
+    const serviceButtons = document.querySelectorAll('.service-item');
+    const laptopTabTitle = document.getElementById('laptopTabTitle');
+    const previewNumber = document.getElementById('previewNumber');
+    const previewTitle = document.getElementById('previewTitle');
+    const previewDesc = document.getElementById('previewDesc');
+    const previewTags = document.getElementById('previewTags');
+    const codeServiceName = document.getElementById('codeServiceName');
+
+    function updateLaptopPreview(index) {
+      currentServiceIndex = index;
+      const data = servicesData[index];
+
+      // Update active button styling
+      serviceButtons.forEach((btn, idx) => {
+        const badge = btn.querySelector('span:last-child');
+        if (idx === index) {
+          btn.classList.remove('border-ink-900/25', 'bg-paper-light/70', 'text-ink-900', 'font-medium');
+          btn.classList.add('border-ink-900', 'bg-royal-900', 'text-paper-light', 'font-semibold');
+          badge.textContent = 'Active →';
+          badge.classList.remove('text-ink-700');
+          badge.classList.add('text-paper-light/90');
+        } else {
+          btn.classList.remove('border-ink-900', 'bg-royal-900', 'text-paper-light', 'font-semibold');
+          btn.classList.add('border-ink-900/25', 'bg-paper-light/70', 'text-ink-900', 'font-medium');
+          badge.textContent = 'Preview';
+          badge.classList.remove('text-paper-light/90');
+          badge.classList.add('text-ink-700');
+        }
+      });
+
+      // Update Laptop Screen Content
+      laptopTabTitle.textContent = data.file;
+      previewNumber.textContent = data.num;
+      previewTitle.textContent = data.title;
+      previewDesc.textContent = data.desc;
+      codeServiceName.textContent = `"${data.title}"`;
+
+      previewTags.innerHTML = data.tags
+        .map(tag => `<span class="font-mono text-[11px] border border-white/25 px-2.5 py-1 text-paper-base/90">${tag}</span>`)
+        .join('');
+    }
+
+    serviceButtons.forEach((btn) => {
+      const idx = parseInt(btn.getAttribute('data-service'), 10);
+      btn.addEventListener('click', () => updateLaptopPreview(idx));
+      btn.addEventListener('mouseenter', () => updateLaptopPreview(idx));
+    });
+
+    // Toggle UI vs Clean Code inside Laptop Screen
+    const laptopModeToggle = document.getElementById('laptopModeToggle');
+    const laptopUiContent = document.getElementById('laptopUiContent');
+    const laptopCodeContent = document.getElementById('laptopCodeContent');
+    let showCode = false;
+
+    laptopModeToggle.addEventListener('click', () => {
+      showCode = !showCode;
+      if (showCode) {
+        laptopUiContent.classList.add('hidden');
+        laptopCodeContent.classList.remove('hidden');
+        laptopModeToggle.textContent = 'Lihat UI';
+      } else {
+        laptopCodeContent.classList.add('hidden');
+        laptopUiContent.classList.remove('hidden');
+        laptopModeToggle.textContent = 'Lihat Kode </>';
+      }
+    });
+
+    // Jump from Laptop CTA directly to Inquiry Form with pre-selected service
+    function selectServiceForInquiry() {
+      const inputService = document.getElementById('inputService');
+      inputService.selectedIndex = currentServiceIndex;
+      document.getElementById('kontak').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('inputName').focus();
+    }
+
+    // 3. BMC Category Filter
+    function filterBmc(category) {
+      document.querySelectorAll('.bmc-filter-btn').forEach(btn => {
+        btn.classList.remove('bg-royal-900', 'text-paper-light');
+        btn.classList.add('bg-paper-light', 'text-ink-900');
+      });
+      const activeBtn = document.getElementById('bmc-btn-' + category);
+      activeBtn.classList.remove('bg-paper-light', 'text-ink-900');
+      activeBtn.classList.add('bg-royal-900', 'text-paper-light');
+
+      document.querySelectorAll('.bmc-card').forEach(card => {
+        if (category === 'all' || card.getAttribute('data-bmc-cat') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 4. Smooth Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-section').forEach(sec => observer.observe(sec));
+
+    // 5. Inquiry Form & Clipboard Brief Generator
+    const inquiryForm = document.getElementById('inquiryForm');
+    const briefResultContainer = document.getElementById('briefResultContainer');
+    const briefResultText = document.getElementById('briefResultText');
+    const copyStatusMsg = document.getElementById('copyStatusMsg');
+
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('inputName').value.trim();
+      const service = document.getElementById('inputService').value;
+      const notes = document.getElementById('inputNotes').value.trim() || 'Ingin konsultasi mengenai pembuatan dan estimasi website.';
+
+      const message = `Halo Tim SEM;COLON (semicolonwirus@gmail.comn),\nPerkenalkan saya *${name}*. Saya tertarik menggunakan layanan *${service}*.\n\nDetail kebutuhan:\n"${notes}"\n\nMohon informasi lebih lanjut untuk jadwal konsultasinya. Terima kasih!`;
+
+      briefResultText.textContent = message;
+      briefResultContainer.classList.remove('hidden');
+
+      const tempInput = document.createElement('textarea');
+      tempInput.value = message;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      copyStatusMsg.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
